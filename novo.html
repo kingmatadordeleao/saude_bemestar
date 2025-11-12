@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-estar e Saúde</title>
+    <style>
+        /* ======= ESTILOS GERAIS ======= */
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            background: url('https://cms-cdn.saipos.com/assets/2023/11/27/delivery-de-comida-saudavel-SAIPOS-sistema-para-restaurante-1_uid_65649ed86972c.jpg') 
+                        no-repeat center center/cover;
+            background-attachment: fixed;
+            filter: grayscale(100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            user-select: none;
+        }
+
+        /* Camada escura sobre a imagem */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            padding: 40px 20px;
+        }
+
+        .gradiente {
+             font-size: 48px;
+              font-weight: bold;
+              background: linear-gradient(to right, #00C853, #00E5FF); 
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+              background-clip: text; 
+              color: transparent;   
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6em;
+            margin-bottom: 30px;
+            color: #f1f1f1;
+        }
+
+        .btn {
+            background-color: #00e676;
+            color: #000;
+            padding: 14px 40px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #00c853;
+            transform: scale(1.05);
+        }
+
+        footer {
+            position: absolute;
+            bottom: 15px;
+            width: 100%;
+            text-align: center;
+            color: #aaa;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 10px;
+            }
+            p {
+                font-size: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content">
+        <h1 class="gradiente"><strong>Bem-estar e Saúde</strong></h1>
+        <p>Descubra como alcançar mais energia, autoestima e qualidade de vida com um plano simples e comprovado.
+        Nosso programa Meta Saudável foi criado para quem quer eliminar gordura, se alimentar melhor e se sentir bem consigo mesmo, sem dietas malucas ou longas horas na academia.
+
+        Em apenas 30 dias, você receberá um plano completo com:</p>
+
+        <p>
+        <ul>
+            <li>Receitas práticas e saborosas;</li>
+            <li>Acompanhamento e motivação diária para manter o foco;</li>
+            <li>Resultados reais e sustentáveis.</li>
+        </ul>
+        </p>
+
+               <p>Transforme seus hábitos, cuide do seu corpo e da sua mente — viva com mais disposição e confiança todos os dias.</p>
+
+        <button class="btn"><a href="https://kiwify.app/pApLTA1?afid=eN39dtIO">Quero Começar Agora</a></button>
+    </div>
+
+    <footer>
+        © 2025 Meta Saudável | Progama Focado em Saúde e Bem-Estar.
+    </footer>
+
+</body>
+</html>
